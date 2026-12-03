@@ -1,87 +1,80 @@
-*{
-    margin:0;
-    padding: 0;
+* {
+  margin: 0;
+  padding: 0;
 }
 
-body{
-    background-color: rgb(133, 166, 231);
+body {
+  background-color: rgb(133, 166, 231);
 }
 
-h1{
-    background-color: black;
-    color: beige;
-    height: 60px;
-    text-align: center;
-    line-height: 60px;
-    margin-top:25px;
-    padding: 8px;
-
+h1 {
+  background-color: black;
+  color: beige;
+  height: 60px;
+  text-align: center;
+  line-height: 60px;
+  margin-top: 25px;
+  padding: 8px;
 }
 
-
-
-.btns{
-   display: flex;
-   justify-content: center;
-   align-items: center;
-   margin-top: 100px;
-   gap:80px;
-   flex-wrap:wrap;
+.btns {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 100px;
+  gap: 80px;
+  flex-wrap: wrap;
 }
 
-.btn{
-    background-color: rgb(57, 180, 118);
-    box-shadow: 1px 1.5px 3px 4px black;
-    
-
-    
+.btn {
+  background-color: rgb(57, 180, 118);
+  box-shadow: 1px 1.5px 3px 4px black;
 }
 
-img{
-    height: 218px;
-    padding-top: 3px;
-    width: 180px;
-    object-fit:contain;
+img {
+  height: 218px;
+  padding-top: 3px;
+  width: 180px;
+  object-fit: contain;
 }
 
-.btn:hover{
-    cursor: pointer;
-    opacity: 0.5;
+.btn:hover {
+  cursor: pointer;
+  opacity: 0.5;
 }
 
-.score-board{
-    margin-top: 120px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap:100px;
+.score-board {
+  margin-top: 120px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 100px;
 }
 
-#user_score,#comp_score{
-    font-size:35px;
+#user_score,
+#comp_score {
+  font-size: 35px;
 }
 
 .result {
-    text-align: center;
-    background-color: rgb(118, 189, 189);
-    display: inline-block;
-    margin-top: 100px;
-    padding: 10px 30px;
+  text-align: center;
+  background-color: rgb(118, 189, 189);
+  display: inline-block;
+  margin-top: 30px;
+  padding: 10px 30px;
 }
 
 .result p {
-    font-size: 30px;
+  font-size: 30px;
 }
-
-
 
 body {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
 
-.tag{
-    font-size: 21px;
-    font-weight: bolder;
+.tag {
+  font-size: 21px;
+  font-weight: bolder;
 }
